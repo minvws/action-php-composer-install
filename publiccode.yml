@@ -1,0 +1,56 @@
+publiccodeYmlVersion: "0.8"
+name: PHP Composer Install GitHub Action
+url: https://github.com/minvws/action-php-composer-install
+softwareType: addon
+developmentStatus: stable
+
+platforms:
+  - linux
+
+categories:
+  - it-development
+
+organisation:
+  uri: https://github.com/minvws
+  name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+description:
+  en:
+    localisedName: PHP Composer Install GitHub Action
+    shortDescription: >-
+      GitHub Action that sets up PHP and installs the Composer dependencies of
+      a PHP project.
+    longDescription: |
+      PHP Composer Install is a reusable GitHub Action for installing the
+      dependencies of a PHP project that uses Composer. It sets up the
+      requested PHP version with Composer, optional PHP extensions and a code
+      coverage driver, and runs composer install. Private dependencies on
+      GitHub can be fetched with an authentication token, dev packages can be
+      excluded, and extra Composer arguments can be passed. The installed PHP
+      version is available as an output.
+    documentation: https://github.com/minvws/action-php-composer-install#readme
+    features:
+      - Sets up a chosen PHP version with Composer
+      - Optional PHP extensions and code coverage driver
+      - Composer authentication with a GitHub token
+      - Optional exclusion of dev packages
+      - Extra Composer arguments
+      - Outputs the installed PHP version
+
+legal:
+  license: EUPL-1.2
+  mainCopyrightOwner: Ministerie van Volksgezondheid, Welzijn en Sport
+
+maintenance:
+  type: internal
+  contacts:
+    - name: Ministerie van Volksgezondheid, Welzijn en Sport
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
+
+dependsOn:
+  proprietary:
+    - name: GitHub Actions
